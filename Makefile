@@ -10,6 +10,7 @@ pipeline: setup
 	$(VENV_DIR)/bin/python load_data.py
 	$(VENV_DIR)/bin/python init_analysis.py
 	$(VENV_DIR)/bin/python stats_analysis.py
+	$(VENV_DIR)/bin/python subset_analysis.py
 
 dashboard: setup
 	@echo "Starting local dashboard on http://localhost:8080"
