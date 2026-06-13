@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Immune Cell Analysis Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 2rem; background: #f5f7fb; color: #111; }
+    main { max-width: 1080px; margin: 0 auto; }
+    h1, h2 { color: #102a43; }
+    .card { background: white; border: 1px solid #d9e2ec; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08); }
+    iframe { width: 100%; min-height: 800px; border: 1px solid #cbd6e2; border-radius: 8px; }
+    a { color: #1d4ed8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { margin: 0; padding-left: 1.2rem; }
+    code { background: #f0f4ff; padding: 0.15rem 0.3rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Immune Cell Analysis Dashboard</h1>
+    <div class="card">
+      <h2>Overview</h2>
+      <p>This dashboard is a static GitHub Pages-friendly front end for the analysis outputs. It embeds the generated Plotly boxplot report and provides quick access to the output CSV files.</p>
+      <p>Generate the outputs with <code>make pipeline</code>, then serve this dashboard locally with <code>make dashboard</code>.</p>
+    </div>
+    <div class="card">
+      <h2>Interactive Boxplots</h2>
+      <iframe src="cell_population_boxplots.html" title="Boxplot dashboard"></iframe>
+    </div>
+    <div class="card">
+      <h2>Generated Outputs</h2>
+      <ul>
+        <li><a href="cell_frequencies.csv">cell_frequencies.csv</a></li>
+        <li><a href="stats_results.csv">stats_results.csv</a></li>
+        <li><a href="cell_population_boxplots.html">cell_population_boxplots.html</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
